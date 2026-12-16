@@ -1,20 +1,19 @@
 KANTOR AI AFFILIATE
 
-Isi proyek:
-- CENTRAL/   : pusat pengendali, komunikasi, laporan pusat, log
-- DIVISI_A/  : data dan laporan Divisi A
-- DIVISI_B/  : data dan laporan Divisi B
-- SYSTEM/    : agen, konfigurasi, skrip, profil browser, cadangan
+Proyek ini dirancang untuk berjalan di Claude. Tidak ada Python atau skrip lokal.
 
-Cara menjalankan semua uji (Windows):
-  Klik dua kali SYSTEM\Scripts\jalankan_semua.bat
+Isi proyek:
+- CENTRAL/   : struktur pusat pengendali (referensi)
+- DIVISI_A/  : struktur data Divisi A (referensi)
+- DIVISI_B/  : struktur data Divisi B (referensi)
+- SYSTEM/    : identitas 9 agen, konfigurasi browser, jadwal, dan status
 
 Status saat ini:
-- Tahap 1 (struktur dan 9 agen): 12/12 uji lulus
-- Tahap 2 (komunikasi dan pengawasan SPV): 10/10 uji lulus
-- Tahap 3 (manager dan pusat pengendali): 17/17 uji lulus
-- Tahap 4 (scheduler) belum dimulai, menunggu persetujuan Direktur Utama
+- Tahap 1 (struktur dan 9 agen) selesai.
+- Tahap 2 (komunikasi dan pengawasan SPV) selesai sebagai rancangan aturan.
+- Tahap 3 (manager dan pusat pengendali) selesai sebagai rancangan aturan.
+- Penyimpanan data dan dashboard akan dipindah ke Google Sheets.
 
 Aturan penting:
 - Jangan menyimpan password di folder ini. Login browser dilakukan manual.
-- File di SYSTEM\Browser_Profiles, CENTRAL\Logs, dan CENTRAL\Communication\inbox tidak ikut git (lihat .gitignore).
+- Data keuangan hanya disimpan di Google Sheets, tidak di repo ini.
