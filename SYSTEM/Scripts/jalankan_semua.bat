@@ -17,6 +17,11 @@ py -3 "%~dp0komunikasi_spv.py" "%BASE%"
 if errorlevel 1 goto gagal
 
 echo.
+echo === Tahap 3: manager dan pusat pengendali ===
+py -3 "%~dp0uji_tahap3.py" "%BASE%"
+if errorlevel 1 goto gagal
+
+echo.
 echo SEMUA UJI LULUS.
 pause
 exit /b 0

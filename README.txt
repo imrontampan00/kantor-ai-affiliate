@@ -12,7 +12,8 @@ Cara menjalankan semua uji (Windows):
 Status saat ini:
 - Tahap 1 (struktur dan 9 agen): 12/12 uji lulus
 - Tahap 2 (komunikasi dan pengawasan SPV): 10/10 uji lulus
-- Tahap 3 belum dimulai, menunggu persetujuan Direktur Utama
+- Tahap 3 (manager dan pusat pengendali): 17/17 uji lulus
+- Tahap 4 (scheduler) belum dimulai, menunggu persetujuan Direktur Utama
 
 Aturan penting:
 - Jangan menyimpan password di folder ini. Login browser dilakukan manual.

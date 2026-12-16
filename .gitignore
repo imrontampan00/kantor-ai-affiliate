@@ -8,3 +8,8 @@ SYSTEM/Backups/
 *.key
 *.pem
 credentials*.json
+
+# Data runtime: laporan dan status berisi angka keuangan
+CENTRAL/Reports/
+CENTRAL/Dashboard/
+SYSTEM/Configuration/status_agen.json
