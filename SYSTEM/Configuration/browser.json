@@ -1,0 +1,28 @@
+{
+  "browser_a": {
+    "divisi": "A",
+    "akun": [
+      "TikTok Ads A",
+      "Shopee Affiliate A"
+    ],
+    "profil": "SYSTEM/Browser_Profiles/browser_a"
+  },
+  "browser_b": {
+    "divisi": "B",
+    "akun": [
+      "TikTok Ads B",
+      "Shopee Affiliate B"
+    ],
+    "profil": "SYSTEM/Browser_Profiles/browser_b"
+  },
+  "browser_c": {
+    "divisi": "PUSAT",
+    "akun": [],
+    "profil": "SYSTEM/Browser_Profiles/browser_c",
+    "catatan": "Hanya pengendali dan dashboard. Bukan mesin scheduler."
+  },
+  "aturan": [
+    "Browser A dan B memakai sesi login sendiri dan tidak boleh saling memakai akun.",
+    "Jika satu browser gagal, browser lain tetap bekerja."
+  ]
+}

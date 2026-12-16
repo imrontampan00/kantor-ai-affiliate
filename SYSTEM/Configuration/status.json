@@ -1,0 +1,11 @@
+{
+  "status_pekerjaan": [
+    "BELUM_DIKERJAKAN",
+    "MENUNGGU_DATA",
+    "SEDANG_DIKERJAKAN",
+    "MENUNGGU_PEMERIKSAAN",
+    "MEMBUTUHKAN_BANTUAN",
+    "SELESAI",
+    "GAGAL"
+  ]
+}

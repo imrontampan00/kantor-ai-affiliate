@@ -1,0 +1,10 @@
+{
+  "pengirim": "",
+  "penerima": "",
+  "waktu": "YYYY-MM-DD HH:MM WIB",
+  "nama_pekerjaan": "",
+  "prioritas": "RENDAH | SEDANG | TINGGI",
+  "batas_waktu": "",
+  "status": "BELUM_DIKERJAKAN",
+  "hasil_pekerjaan": ""
+}

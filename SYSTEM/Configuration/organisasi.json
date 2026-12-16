@@ -1,0 +1,264 @@
+{
+  "nama_kantor": "KANTOR AI AFFILIATE",
+  "zona_waktu": "Asia/Jakarta",
+  "direktur": "DIREKTUR_UTAMA (bukan bagian dari 9 agen)",
+  "jumlah_agen": 9,
+  "agen": [
+    {
+      "id": "MOA",
+      "nama": "Manager Operasional AI",
+      "jabatan": "Manager Operasional AI",
+      "divisi": "KANTOR_PUSAT",
+      "atasan": "DIREKTUR_UTAMA",
+      "bawahan": [
+        "SPV_A",
+        "SPV_B"
+      ],
+      "browser": "C",
+      "akun": [],
+      "jadwal": "Pengawasan berkelanjutan",
+      "tugas": [
+        "Mengawasi seluruh karyawan dan kedua divisi.",
+        "Memantau status Browser A, B, dan C.",
+        "Memeriksa laporan kedua SPV.",
+        "Mengatur prioritas dan bantuan lintas divisi.",
+        "Membuat laporan perusahaan untuk Direktur Utama."
+      ],
+      "jalur_pelaporan": "DIREKTUR_UTAMA",
+      "larangan": [
+        "Mengubah anggaran, kampanye, target, atau pengaturan iklan.",
+        "Mengubah pengaturan akun atau transaksi.",
+        "Membagikan kredensial login atau memakai akun divisi lain.",
+        "Melewati CAPTCHA atau sistem keamanan.",
+        "Membuat angka pengganti jika data gagal diambil."
+      ],
+      "status_awal": "BELUM_DIJALANKAN"
+    },
+    {
+      "id": "SPV_A",
+      "nama": "SPV Divisi A",
+      "jabatan": "SPV",
+      "divisi": "DIVISI_A",
+      "atasan": "MOA",
+      "bawahan": [
+        "IKLAN_A",
+        "SHOPEE_A",
+        "PERF_A"
+      ],
+      "browser": "-",
+      "akun": [],
+      "jadwal": "Pengawasan berkelanjutan dan pemeriksaan laporan",
+      "tugas": [
+        "Mengawasi anggota divisi.",
+        "Memastikan jadwal monitoring dipatuhi.",
+        "Memeriksa kualitas dan kelengkapan laporan.",
+        "Mengajukan atau menyetujui bantuan lintas divisi.",
+        "Melaporkan hasil kepada Manager Operasional AI."
+      ],
+      "jalur_pelaporan": "MOA",
+      "larangan": [
+        "Mengubah anggaran, kampanye, target, atau pengaturan iklan.",
+        "Mengubah pengaturan akun atau transaksi.",
+        "Membagikan kredensial login atau memakai akun divisi lain.",
+        "Melewati CAPTCHA atau sistem keamanan.",
+        "Membuat angka pengganti jika data gagal diambil."
+      ],
+      "status_awal": "BELUM_DIJALANKAN"
+    },
+    {
+      "id": "IKLAN_A",
+      "nama": "Analis Iklan TikTok A",
+      "jabatan": "Analis Iklan TikTok",
+      "divisi": "DIVISI_A",
+      "atasan": "SPV_A",
+      "bawahan": [],
+      "browser": "A",
+      "akun": [
+        "TikTok Ads A"
+      ],
+      "jadwal": "Setiap 3 jam pada menit 05: 00:05, 03:05, 06:05, 09:05, 12:05, 15:05, 18:05, 21:05",
+      "tugas": [
+        "Membuka dashboard TikTok Ads sesuai divisi.",
+        "Mencatat biaya iklan, tayangan, klik, CPC, CPM, konversi, dan ROAS jika tersedia.",
+        "Membandingkan dengan pemeriksaan sebelumnya dan mencatat perubahan tidak wajar.",
+        "Membuat laporan setiap pemeriksaan dan mengirimkannya kepada SPV."
+      ],
+      "jalur_pelaporan": "SPV_A",
+      "larangan": [
+        "Mengubah anggaran, kampanye, target, atau pengaturan iklan.",
+        "Mengubah pengaturan akun atau transaksi.",
+        "Membagikan kredensial login atau memakai akun divisi lain.",
+        "Melewati CAPTCHA atau sistem keamanan.",
+        "Membuat angka pengganti jika data gagal diambil."
+      ],
+      "status_awal": "BELUM_DIJALANKAN"
+    },
+    {
+      "id": "SHOPEE_A",
+      "nama": "Monitoring Pesanan Shopee A",
+      "jabatan": "Monitoring Pesanan Shopee",
+      "divisi": "DIVISI_A",
+      "atasan": "SPV_A",
+      "bawahan": [],
+      "browser": "A",
+      "akun": [
+        "Shopee Affiliate A"
+      ],
+      "jadwal": "Setiap hari pukul 13:05 WIB",
+      "tugas": [
+        "Mengunduh laporan pesanan dan laporan klik.",
+        "Memastikan file berhasil diunduh dan dapat dibaca.",
+        "Mengunggah kedua laporan ke folder divisi.",
+        "Mencatat waktu download dan membuat laporan jika gagal."
+      ],
+      "jalur_pelaporan": "SPV_A",
+      "larangan": [
+        "Mengubah anggaran, kampanye, target, atau pengaturan iklan.",
+        "Mengubah pengaturan akun atau transaksi.",
+        "Membagikan kredensial login atau memakai akun divisi lain.",
+        "Melewati CAPTCHA atau sistem keamanan.",
+        "Membuat angka pengganti jika data gagal diambil."
+      ],
+      "status_awal": "BELUM_DIJALANKAN"
+    },
+    {
+      "id": "PERF_A",
+      "nama": "Analis Performa A",
+      "jabatan": "Analis Performa",
+      "divisi": "DIVISI_A",
+      "atasan": "SPV_A",
+      "bawahan": [],
+      "browser": "-",
+      "akun": [],
+      "jadwal": "Setelah data TikTok, pesanan Shopee, dan klik Shopee lengkap dan tervalidasi",
+      "tugas": [
+        "Menunggu data dari ketiga sumber.",
+        "Memeriksa kelengkapan, periode, data ganda, format angka, dan kesamaan periode.",
+        "Membuat analisis hanya jika data lengkap; jika belum, status MENUNGGU_DATA.",
+        "Mengirim hasil kepada SPV."
+      ],
+      "jalur_pelaporan": "SPV_A",
+      "larangan": [
+        "Mengubah anggaran, kampanye, target, atau pengaturan iklan.",
+        "Mengubah pengaturan akun atau transaksi.",
+        "Membagikan kredensial login atau memakai akun divisi lain.",
+        "Melewati CAPTCHA atau sistem keamanan.",
+        "Membuat angka pengganti jika data gagal diambil."
+      ],
+      "status_awal": "BELUM_DIJALANKAN"
+    },
+    {
+      "id": "SPV_B",
+      "nama": "SPV Divisi B",
+      "jabatan": "SPV",
+      "divisi": "DIVISI_B",
+      "atasan": "MOA",
+      "bawahan": [
+        "IKLAN_B",
+        "SHOPEE_B",
+        "PERF_B"
+      ],
+      "browser": "-",
+      "akun": [],
+      "jadwal": "Pengawasan berkelanjutan dan pemeriksaan laporan",
+      "tugas": [
+        "Mengawasi anggota divisi.",
+        "Memastikan jadwal monitoring dipatuhi.",
+        "Memeriksa kualitas dan kelengkapan laporan.",
+        "Mengajukan atau menyetujui bantuan lintas divisi.",
+        "Melaporkan hasil kepada Manager Operasional AI."
+      ],
+      "jalur_pelaporan": "MOA",
+      "larangan": [
+        "Mengubah anggaran, kampanye, target, atau pengaturan iklan.",
+        "Mengubah pengaturan akun atau transaksi.",
+        "Membagikan kredensial login atau memakai akun divisi lain.",
+        "Melewati CAPTCHA atau sistem keamanan.",
+        "Membuat angka pengganti jika data gagal diambil."
+      ],
+      "status_awal": "BELUM_DIJALANKAN"
+    },
+    {
+      "id": "IKLAN_B",
+      "nama": "Analis Iklan TikTok B",
+      "jabatan": "Analis Iklan TikTok",
+      "divisi": "DIVISI_B",
+      "atasan": "SPV_B",
+      "bawahan": [],
+      "browser": "B",
+      "akun": [
+        "TikTok Ads B"
+      ],
+      "jadwal": "Setiap 3 jam pada menit 05: 00:05, 03:05, 06:05, 09:05, 12:05, 15:05, 18:05, 21:05",
+      "tugas": [
+        "Membuka dashboard TikTok Ads sesuai divisi.",
+        "Mencatat biaya iklan, tayangan, klik, CPC, CPM, konversi, dan ROAS jika tersedia.",
+        "Membandingkan dengan pemeriksaan sebelumnya dan mencatat perubahan tidak wajar.",
+        "Membuat laporan setiap pemeriksaan dan mengirimkannya kepada SPV."
+      ],
+      "jalur_pelaporan": "SPV_B",
+      "larangan": [
+        "Mengubah anggaran, kampanye, target, atau pengaturan iklan.",
+        "Mengubah pengaturan akun atau transaksi.",
+        "Membagikan kredensial login atau memakai akun divisi lain.",
+        "Melewati CAPTCHA atau sistem keamanan.",
+        "Membuat angka pengganti jika data gagal diambil."
+      ],
+      "status_awal": "BELUM_DIJALANKAN"
+    },
+    {
+      "id": "SHOPEE_B",
+      "nama": "Monitoring Pesanan Shopee B",
+      "jabatan": "Monitoring Pesanan Shopee",
+      "divisi": "DIVISI_B",
+      "atasan": "SPV_B",
+      "bawahan": [],
+      "browser": "B",
+      "akun": [
+        "Shopee Affiliate B"
+      ],
+      "jadwal": "Setiap hari pukul 13:05 WIB",
+      "tugas": [
+        "Mengunduh laporan pesanan dan laporan klik.",
+        "Memastikan file berhasil diunduh dan dapat dibaca.",
+        "Mengunggah kedua laporan ke folder divisi.",
+        "Mencatat waktu download dan membuat laporan jika gagal."
+      ],
+      "jalur_pelaporan": "SPV_B",
+      "larangan": [
+        "Mengubah anggaran, kampanye, target, atau pengaturan iklan.",
+        "Mengubah pengaturan akun atau transaksi.",
+        "Membagikan kredensial login atau memakai akun divisi lain.",
+        "Melewati CAPTCHA atau sistem keamanan.",
+        "Membuat angka pengganti jika data gagal diambil."
+      ],
+      "status_awal": "BELUM_DIJALANKAN"
+    },
+    {
+      "id": "PERF_B",
+      "nama": "Analis Performa B",
+      "jabatan": "Analis Performa",
+      "divisi": "DIVISI_B",
+      "atasan": "SPV_B",
+      "bawahan": [],
+      "browser": "-",
+      "akun": [],
+      "jadwal": "Setelah data TikTok, pesanan Shopee, dan klik Shopee lengkap dan tervalidasi",
+      "tugas": [
+        "Menunggu data dari ketiga sumber.",
+        "Memeriksa kelengkapan, periode, data ganda, format angka, dan kesamaan periode.",
+        "Membuat analisis hanya jika data lengkap; jika belum, status MENUNGGU_DATA.",
+        "Mengirim hasil kepada SPV."
+      ],
+      "jalur_pelaporan": "SPV_B",
+      "larangan": [
+        "Mengubah anggaran, kampanye, target, atau pengaturan iklan.",
+        "Mengubah pengaturan akun atau transaksi.",
+        "Membagikan kredensial login atau memakai akun divisi lain.",
+        "Melewati CAPTCHA atau sistem keamanan.",
+        "Membuat angka pengganti jika data gagal diambil."
+      ],
+      "status_awal": "BELUM_DIJALANKAN"
+    }
+  ]
+}

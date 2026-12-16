@@ -1,0 +1,16 @@
+{
+  "zona_waktu": "Asia/Jakarta",
+  "analis_iklan_tiktok": [
+    "00:05",
+    "03:05",
+    "06:05",
+    "09:05",
+    "12:05",
+    "15:05",
+    "18:05",
+    "21:05"
+  ],
+  "monitoring_shopee": "13:05",
+  "analis_performa": "Setelah data lengkap dan tervalidasi",
+  "catatan": "Scheduler harus berjalan sendiri, tidak bergantung pada Browser C."
+}

@@ -1,0 +1,10 @@
+# Data operasional dan rahasia: jangan masuk ke git
+CENTRAL/Communication/inbox/
+CENTRAL/Logs/
+SYSTEM/Browser_Profiles/browser_*/*
+!SYSTEM/Browser_Profiles/browser_*/LIHAT_DULU.txt
+SYSTEM/Backups/
+*.env
+*.key
+*.pem
+credentials*.json

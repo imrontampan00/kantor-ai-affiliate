@@ -1,0 +1,2 @@
+Folder profil browser. Login dilakukan manual oleh Direktur Utama di komputer ini.
+Jangan menyimpan password di folder ini.

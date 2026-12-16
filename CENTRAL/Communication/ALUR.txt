@@ -1,0 +1,3 @@
+Analis -> SPV -> Manager Operasional AI -> Direktur Utama
+Antar-SPV diperbolehkan untuk meminta bantuan, membagi pekerjaan, menyampaikan masalah, dan memeriksa status.
+Manager Operasional AI harus dapat melihat seluruh komunikasi penting.
